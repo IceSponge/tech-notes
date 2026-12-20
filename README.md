@@ -26,6 +26,7 @@
 
 | 日期 | 技术记录 | 分类 | 状态 |
 | --- | --- | --- | --- |
+| 2026-12-20 | [Windows 11 下 Skydive 启动失败：Skydive did not receive UIAccess](./2026-12-20-skydive-uiaccess.md) | AI / Windows | ✅ 已解决 |
 | 2026-12-14 | [Windows 11 虚拟机平台启用失败排查：从 0x800f0922 到 VMware Bridge Protocol 残留清理](./2026-12-14-windows-vmp-vmware-bridge-troubleshooting.md) | Windows / 网络 | ✅ 已解决 |
 | 2026-11-29 | [Codex 与 FlClash 连接超时排查记录](./2026-11-29-codex-flclash-timeout.md) | AI / 网络 | ✅ 已解决 |
 
