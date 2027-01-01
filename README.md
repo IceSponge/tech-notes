@@ -26,6 +26,7 @@
 
 | 日期 | 技术记录 | 分类 | 状态 |
 | --- | --- | --- | --- |
+| 2027-01-01 | [Google 账号关联日本，但 Google One 仍显示港币：Google Play 地区异常排查](./2027-01-01-google-play-country-currency-troubleshooting.md) | Android / Google 服务 | ✅ Play 地区已解决，报价待复核 |
 | 2026-12-30 | [Windows 下 ChatGPT/Codex 本地执行失败：从 setup refresh had errors 到工作区 ACL 修复](./2026-12-30-codex-windows-sandbox-acl-troubleshooting.md) | AI / Windows | ✅ 已解决 |
 | 2026-12-20 | [Windows 11 下 Skydive 启动失败：Skydive did not receive UIAccess](./2026-12-20-skydive-uiaccess.md) | AI / Windows | ✅ 已解决 |
 | 2026-12-14 | [Windows 11 虚拟机平台启用失败排查：从 0x800f0922 到 VMware Bridge Protocol 残留清理](./2026-12-14-windows-vmp-vmware-bridge-troubleshooting.md) | Windows / 网络 | ✅ 已解决 |
